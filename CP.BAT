@@ -1,0 +1,13 @@
+copy main.cpp a:
+copy main.h a:
+copy main.def a:
+copy main.prj a:
+copy main.rc  a:
+copy main.exe a:
+copy dejafait.cpp a:
+copy dejafait.obj a:
+copy intro.* a:
+copy *.dat a:
+copy *.ico a:
+copy c:\tc\winstub*.* a:
+copy cp.bat a:
